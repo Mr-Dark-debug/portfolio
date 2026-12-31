@@ -1,6 +1,6 @@
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ||
-  "https://prashant.sbs";
+  "https://prashant-aiml.vercel.app";
 
 export const SITE_NAME = "Prashant Choudhary";
 export const SITE_TITLE =
