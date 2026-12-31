@@ -9,11 +9,11 @@ export const publicProfile = {
     status: "ongoing",
   },
   publicLinks: {
-    website: "https://prashant.sbs/",
+    website: "https://prashant-aiml.vercel.app/",
     github: "https://github.com/Mr-Dark-debug",
     linkedin: "https://www.linkedin.com/in/mr-dark-debug",
     youtube: "https://youtube.com/@prashantelsewhere",
-    blog: "https://prashant.sbs/en/blog",
+    blog: "https://prashant-aiml.vercel.app/en/blog",
     x: "https://x.com/prashanttto",
   },
   verifiedFacts: [
@@ -25,6 +25,7 @@ export const publicProfile = {
 };
 
 export const allowedProfileHosts = new Set([
+  "prashant-aiml.vercel.app",
   "www.prashant.sbs",
   "prashant.sbs",
   "github.com",

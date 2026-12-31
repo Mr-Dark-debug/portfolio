@@ -32,7 +32,7 @@ import HomeSocialSignals from "@/components/home-social-signals";
 import type { SocialItem } from "@/lib/studio/schema";
 
 const profileLinks = [
-  { href: "https://prashant.sbs/", label: "Website" },
+  { href: "https://prashant-aiml.vercel.app/", label: "Website" },
   { href: "https://github.com/Mr-Dark-debug", label: "GitHub" },
   { href: "https://www.linkedin.com/in/mr-dark-debug", label: "LinkedIn" },
   { href: "https://youtube.com/@prashantelsewhere", label: "YouTube" },
